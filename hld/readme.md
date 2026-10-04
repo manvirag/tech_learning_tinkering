@@ -97,7 +97,7 @@
    38. JioCinema: https://blog.jiocinema.com/
    39. Tinder
    40. Notion
-   41. 
+   41. Feedly 
 
 
 
